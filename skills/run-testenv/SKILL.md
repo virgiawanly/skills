@@ -1,6 +1,6 @@
 ---
 name: run-testenv
-description: Start or stop an isolated local environment for testing one PR, issue, or branch, with its own env file, separate database, and running server. Use when the user says "buatkan env untuk testing #70", "setup env PR ini", "nyalakan server testing", "stop server testing", or "hapus database testing".
+description: Start or stop an isolated local environment for testing one PR, issue, or branch, with its own env file, separate database, and running server. Use when the user says "buatkan env untuk testing PR 70", "setup env PR ini", "nyalakan server testing", "stop server testing", or "hapus database testing".
 argument-hint: "start [PR/issue/branch] | stop [name]"
 ---
 
