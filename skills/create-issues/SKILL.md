@@ -10,7 +10,7 @@ Turn agreed work into GitHub issues that someone can pick up without this conver
 
 Use the source the user named: a spec, a roadmap section, an existing issue, or the discussion in this conversation. Read it fully, along with the code it touches, so that finished work does not become an issue.
 
-If decisions that change the issues are still open, settle them first by following `${CLAUDE_PLUGIN_ROOT}/skills/discuss/SKILL.md`, stopping before its final popup.
+If decisions that change the issues are still open, settle them first by following `../discuss/SKILL.md`, relative to this skill's folder, stopping before its final popup.
 
 ## 2. Learn the project's style
 
@@ -24,7 +24,7 @@ Search open and closed issues for the same work. Leave duplicates out and mentio
 
 ## 3. Ask how to split
 
-Ask with `AskUserQuestion` every time, recommending what fits this work:
+Ask in a popup every time, using `AskUserQuestion` or your agent's own question tool, recommending what fits this work:
 
 - **By complete flow**: each issue delivers one behavior that can be tried, from interface to database
 - **By layer**: separate issues for database, API, and interface
@@ -42,10 +42,10 @@ Show all drafts in chat: a table with number, title, labels, milestone, and depe
 
 ## 5. Confirm once
 
-Open an `AskUserQuestion` popup whose question states the repository, whether it is public or private, and the number of issues. Options: create all of them (Recommended), change something first, save the drafts to a file only.
+Open a popup whose question states the repository, whether it is public or private, and the number of issues. Options: create all of them (Recommended), change something first, save the drafts to a file only. Without a popup tool, ask this in chat and wait for the answer.
 
 ## 6. Create
 
 Create them in dependency order with `gh issue create --body-file`, replacing draft numbers with the real issue numbers as they become known. If one fails, stop, report which were created, and do not create those again on retry.
 
-Finish with the list of issue URLs and which one can be started first. `virgiawanly:pick-task` can take it from there.
+Finish with the list of issue URLs and which one can be started first. The `pick-task` skill can take it from there.

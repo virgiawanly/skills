@@ -32,7 +32,7 @@ If the user asked for one line or a full message, make every candidate that form
 
 ## 4. Offer the choice
 
-Show any multi-line message or split plan in chat first, because the popup flattens line breaks. Then ask with `AskUserQuestion`, loading it with ToolSearch if deferred. Use a short label for the kind of message, put the message itself in the description, and place the recommended one first with "(Recommended)". The tool adds "Other"; treat text written there as a revision request or as the final message, whichever it reads as.
+Show any multi-line message or split plan in chat first, because the popup flattens line breaks. Then ask with `AskUserQuestion` or your agent's own question tool. Use a short label for the kind of message, put the message itself in the description, and place the recommended one first with "(Recommended)". If the tool does not add an "Other" choice, say that a written answer is welcome. Treat text written there as a revision request or as the final message, whichever it reads as.
 
 If the popup tool is unavailable, show the candidates in chat in separate code blocks and stop there.
 

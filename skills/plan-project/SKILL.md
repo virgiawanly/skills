@@ -8,7 +8,7 @@ Interview the user about the application, then turn the answers into documents a
 
 ## Before asking
 
-- Read `${CLAUDE_PLUGIN_ROOT}/skills/discuss/SKILL.md`. Its sections "Ask through popups", "Read the answers", and "Without the popup tool" govern every question here. Its closing section does not apply.
+- Read `../discuss/SKILL.md`, relative to this skill's folder. Its sections "Ask through popups", "Read the answers", and "Without the popup tool" govern every question here. Its closing section does not apply.
 - Read whatever exists already: briefs, mockups, code, docs. Treat stated facts as answered.
 - If some of the documents below exist, this may be an interrupted interview. Continue from the first incomplete stage. Never overwrite a document this interview did not write without approval.
 
@@ -53,4 +53,4 @@ After approval, set up the tasks as chosen in stage 6:
 
 ## Finish
 
-Stop here, and suggest starting the scaffolding task as the next step, through `/virgiawanly:pick-task`. Do not commit unless asked.
+Stop here, and suggest starting the scaffolding task as the next step, through the `pick-task` skill. Do not commit unless asked.

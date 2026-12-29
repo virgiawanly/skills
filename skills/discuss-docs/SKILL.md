@@ -8,7 +8,7 @@ Reach agreement on the work, then record what was agreed so that a later reader 
 
 ## 1. Discuss
 
-Follow `${CLAUDE_PLUGIN_ROOT}/skills/discuss/SKILL.md` through its summary, with two additions:
+Follow `../discuss/SKILL.md`, relative to this skill's folder, through its summary, with two additions:
 
 - While finding facts, also read the PRD, the related specs, the roadmap, existing ADRs, and the glossary if there is one. Use the glossary's terms in every question.
 - When an answer contradicts a document or the code, say so and ask which one is right.
@@ -22,10 +22,10 @@ Stop before that skill's final popup. Change no files yet.
 Work out which documents the decisions affect. Only these qualify:
 
 - **ADR**: a decision that is hard to reverse, would surprise a later reader, and had real alternatives. All three must hold; most decisions do not need one.
-- **PRD or spec**: an existing section that the decisions made wrong or incomplete. Do not create a new PRD; that is the job of `virgiawanly:plan-project`.
+- **PRD or spec**: an existing section that the decisions made wrong or incomplete. Do not create a new PRD; that is the job of the `plan-project` skill.
 - **Roadmap**: tasks to add, change, or remove in an existing roadmap. Skip this if the project tracks its tasks in GitHub Issues.
 
-Offer them in one multi-select `AskUserQuestion` popup, one option per change, naming the file and what would change in it. Mark the ones you would defend "(Recommended)". If there are more than 4 changes, group them by document. If there is only one, ask a yes or no question about it. If nothing qualifies, say so and skip to step 4.
+Offer them in one multi-select popup, one option per change, naming the file and what would change in it. Mark the ones you would defend "(Recommended)". If there are more than 4 changes, group them by document. If there is only one, ask a yes or no question about it. If nothing qualifies, say so and skip to step 4.
 
 ## 3. Write
 
@@ -39,4 +39,4 @@ List the files changed, and any document left outdated because the user did not 
 
 ## 4. Continue
 
-Open the final popup from the discuss skill: start implementation, revise a decision, or save as handoff. Add a fourth option, creating GitHub issues with `virgiawanly:create-issues`, if the project uses them. If a revised decision affects a document already written, update that document too.
+Open the final popup from the discuss skill: start implementation, revise a decision, or save as handoff. Add a fourth option, creating GitHub issues with the `create-issues` skill, if the project uses them. If a revised decision affects a document already written, update that document too.

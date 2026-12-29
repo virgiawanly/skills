@@ -8,7 +8,7 @@ Write a document that lets an agent with no memory of this conversation continue
 
 ## 1. Choose the path
 
-Run `"${CLAUDE_PLUGIN_ROOT}/scripts/handoff-prefix.sh"` from the project. It prints a path prefix in the OS temp folder, `<temp>/handoff-<project>-`, shared by all worktrees of the project. A location given by the user wins.
+Stay in the project folder and run `sh <path>` on `scripts/handoff-prefix.sh`, relative to this skill's folder. It prints a path prefix in the OS temp folder, `<temp>/handoff-<project>-`, shared by all worktrees of the project. A location given by the user wins.
 
 Save to `<prefix>YYYY-MM-DD-HHMM-<topic>.md`, using the local time and a short kebab-case topic. Never overwrite an existing handoff.
 
@@ -35,4 +35,4 @@ Leave out passwords, API keys, tokens, and personal data. Name where a secret li
 
 ## 4. Report
 
-Give the file's absolute path, and say that `/virgiawanly:resume-session` in a new session continues from it. If you saved to a location the user chose, give the full command with that path, because resume-session searches only the temp folder. Mention that the OS may clear temp files after a few days or a restart.
+Give the file's absolute path, and say that the `resume-session` skill in a new session continues from it. If you saved to a location the user chose, give the full command with that path, because resume-session searches only the temp folder. Mention that the OS may clear temp files after a few days or a restart.

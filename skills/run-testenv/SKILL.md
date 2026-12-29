@@ -6,7 +6,7 @@ argument-hint: "start [PR/issue/branch] | stop [name]"
 
 Give the user a running copy of one change to test by hand, and remove it cleanly afterwards.
 
-Pick the mode from the request: **start** when they want to test something, **stop** when they are finished. With neither stated, show the recorded environments and ask with `AskUserQuestion`.
+Pick the mode from the request: **start** when they want to test something, **stop** when they are finished. With neither stated, show the recorded environments and ask in a popup, using `AskUserQuestion` or your agent's own question tool, or in chat if it has none.
 
 ## The record
 

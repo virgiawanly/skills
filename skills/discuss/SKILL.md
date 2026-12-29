@@ -12,7 +12,7 @@ Read the code, docs, issues, and mockups that the request touches. Facts are you
 
 ## 2. Ask through popups
 
-Ask every question with the `AskUserQuestion` tool, never as a list in chat. The user answers by clicking: the popup shows one question at a time, moves between them with the left and right arrows, and always offers "Other" for a written answer. If the tool is deferred, load it with ToolSearch.
+Ask every question with a popup tool, never as a list in chat: `AskUserQuestion` in Claude Code, or your agent's own question tool. The user answers by clicking: the popup shows one question at a time, moves between them with the left and right arrows, and always offers "Other" for a written answer. If the tool is deferred, load it first. If it lacks something described here, such as multiple selection or the "Other" answer, stay within its limits and say in the question that a written answer is welcome.
 
 Each popup is one round:
 
@@ -53,12 +53,12 @@ Then open a final popup asking what to do next:
 
 1. Start implementation (Recommended)
 2. Revise a decision: ask which one, reopen it and whatever depends on it, then close again
-3. Save as handoff: call the Skill tool for `virgiawanly:save-session`
+3. Save as handoff: use the `save-session` skill
 
 Implementation begins only when the user picks it.
 
 ## Without the popup tool
 
-If `AskUserQuestion` is unavailable, ask numbered questions in chat with lettered options, recommendation first, so the user can reply "1a 2b". Mark questions that accept several letters, such as "3a,c".
+If your agent has no question tool, or it cannot be used in the current mode, ask numbered questions in chat with lettered options, recommendation first, so the user can reply "1a 2b". Mark questions that accept several letters, such as "3a,c". Then stop and wait for the answer.
 
 Use the user's language for questions, options, and summary.
